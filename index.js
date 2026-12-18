@@ -127,4 +127,22 @@ function showProducts(list) {
     });
 }
 
+// Первоначальный вывод товаров
+showProducts(products);
+
+
+// Фильтрация товаров
+function filterProducts() {
+
+    let search = searchInput.value.toLowerCase().trim();
+
+    let minPrice = priceFrom.value == "" ? 0 : Number(priceFrom.value);
+    let maxPrice = priceTo.value == "" ? Infinity : Number(priceTo.value);
+
+    let noCategory = !category1.checked &&
+                     !category2.checked &&
+                     !category3.checked &&
+                     !category4.checked;
+
+    let result = products.filter(function(item) {
 
