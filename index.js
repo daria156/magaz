@@ -181,7 +181,7 @@ category4.addEventListener("change", filterProducts);
 priceFrom.addEventListener("input", filterProducts);
 priceTo.addEventListener("input", filterProducts);
 
-// Открытие страницы добавления товара
+
 if (openPage != null) {
     openPage.addEventListener("click", function() {
         mainContainer.style.display = "none";
@@ -189,5 +189,26 @@ if (openPage != null) {
         openPage.style.display = "none";
     });
 }
+
+backButton.addEventListener("click", function() {
+    addPage.style.display = "none";
+    mainContainer.style.display = "flex";
+
+    if (openPage != null) {
+        openPage.style.display = "block";
+    }
+
+    filterProducts();
+});
+
+
+
+
+
+
+
+
+
+
 
 
