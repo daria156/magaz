@@ -237,13 +237,22 @@ addButton.addEventListener("click", function() {
 
         showProducts(products);
 
-        // Очистка формы
+
         productName.value = "";
         productPrice.value = "";
         productImage.value = "";
 
-       
 
+        addPage.style.display = "none";
+        mainContainer.style.display = "flex";
+
+        if (openPage != null) {
+            openPage.style.display = "block";
+        }
+    };
+
+    reader.readAsDataURL(file);
+});
 
 
 
