@@ -201,7 +201,6 @@ backButton.addEventListener("click", function() {
     filterProducts();
 });
 
-// Добавление нового товара
 addButton.addEventListener("click", function() {
 
     let name = productName.value.trim();
@@ -226,6 +225,23 @@ addButton.addEventListener("click", function() {
         };
 
         products.push(newProduct);
+
+        searchInput.value = "";
+        priceFrom.value = "";
+        priceTo.value = "";
+
+        category1.checked = false;
+        category2.checked = false;
+        category3.checked = false;
+        category4.checked = false;
+
+        showProducts(products);
+
+    
+
+
+
+
 
 
 
