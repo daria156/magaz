@@ -165,6 +165,19 @@ function filterProducts() {
 
 searchButton.addEventListener("click", filterProducts);
 
+searchInput.addEventListener("input", filterProducts);
+
+searchInput.addEventListener("keydown", function(event) {
+    if (event.key == "Enter") {
+        filterProducts();
+    }
+});
+
+
+
+
+
+
 
 
 
