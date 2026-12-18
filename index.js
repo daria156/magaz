@@ -130,7 +130,6 @@ function showProducts(list) {
 showProducts(products);
 
 
-// Фильтрация товаров
 function filterProducts() {
 
     let search = searchInput.value.toLowerCase().trim();
@@ -144,3 +143,6 @@ function filterProducts() {
                      !category4.checked;
 
     let result = products.filter(function(item) {
+
+        let searchCheck = item.name.toLowerCase().includes(search);
+
