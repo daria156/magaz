@@ -146,3 +146,14 @@ function filterProducts() {
 
         let searchCheck = item.name.toLowerCase().includes(search);
 
+     
+        let categoryCheck = noCategory ||
+            (category1.checked && item.category == "cat1") ||
+            (category2.checked && item.category == "cat2") ||
+            (category3.checked && item.category == "cat3") ||
+            (category4.checked && item.category == "cat4");
+
+
+
+
+
