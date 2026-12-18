@@ -143,64 +143,79 @@ body {
 .add-product-button {
     position: fixed;
     right: 35px;
-    bottom: 30px;
-    width: 60px;
-    height: 60px;
-    background-color: #c1ec55;
-    color: #171719;
+    bottom: 35px;
+
+    width: 65px;
+    height: 65px;
+
     border: none;
     border-radius: 50%;
+
+    background-color: #c1ec55;
+    color: #171719;
+
     font-size: 38px;
     cursor: pointer;
 }
 
 
+/* Страница добавления товара */
+
 .add-product-page {
     display: none;
-    min-height: 100vh;
+    min-height: 80vh;
     padding: 50px 20px;
 }
+
+
+/* Форма */
 
 .add-product-form {
     max-width: 500px;
     margin: 0 auto;
     padding: 30px;
+
     background-color: #222226;
-    border: 1px solid #38383e;
-    border-radius: 12px;
+    border-radius: 18px;
 }
 
 .add-product-form h2 {
-    color: #c1ec55;
+    color: white;
     margin-bottom: 25px;
 }
 
-.add-product-form input {
+.add-product-form input,
+.add-product-form select {
+    display: block;
     width: 100%;
+    box-sizing: border-box;
+
+    margin-bottom: 20px;
     padding: 13px;
-    margin: 12px 0 20px;
-    background-color: #303034;
-    border: 1px solid #45454a;
-    border-radius: 7px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #333338;
     color: white;
 }
 
 .add-product-form label {
     display: block;
-    margin-top: 10px;
+    color: white;
+    margin-bottom: 10px;
 }
 
 .form-buttons {
     display: flex;
     gap: 12px;
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 .form-buttons button {
-    flex: 1;
-    padding: 13px;
+    padding: 12px;
     border: none;
-    border-radius: 7px;
+    border-radius: 8px;
     cursor: pointer;
 }
 
