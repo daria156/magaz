@@ -201,6 +201,32 @@ backButton.addEventListener("click", function() {
     filterProducts();
 });
 
+// Добавление нового товара
+addButton.addEventListener("click", function() {
+
+    let name = productName.value.trim();
+    let price = Number(productPrice.value);
+    let category = productCategory.value;
+    let file = productImage.files[0];
+
+    if (name == "" || price <= 0 || !file) {
+        alert("Заполните все поля!");
+        return;
+    }
+
+    let reader = new FileReader();
+
+    reader.onload = function() {
+
+        let newProduct = {
+            name: name,
+            price: price,
+            category: category,
+            image: reader.result
+        };
+
+        products.push(newProduct);
+
 
 
 
