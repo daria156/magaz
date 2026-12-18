@@ -154,6 +154,16 @@ function filterProducts() {
             (category4.checked && item.category == "cat4");
 
 
+        let priceCheck = item.price >= minPrice &&
+                         item.price <= maxPrice;
+
+        return searchCheck && categoryCheck && priceCheck;
+    });
+
+    showProducts(result);
+}
+
+
 
 
 
