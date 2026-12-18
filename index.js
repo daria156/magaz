@@ -172,27 +172,22 @@ searchInput.addEventListener("keydown", function(event) {
         filterProducts();
     }
 });
-// Фильтры категорий
+
 category1.addEventListener("change", filterProducts);
 category2.addEventListener("change", filterProducts);
 category3.addEventListener("change", filterProducts);
 category4.addEventListener("change", filterProducts);
 
-
-// Фильтры цены
 priceFrom.addEventListener("input", filterProducts);
 priceTo.addEventListener("input", filterProducts);
 
-
-
-
-
-
-
-
-
-
-
-
+// Открытие страницы добавления товара
+if (openPage != null) {
+    openPage.addEventListener("click", function() {
+        mainContainer.style.display = "none";
+        addPage.style.display = "block";
+        openPage.style.display = "none";
+    });
+}
 
 
