@@ -237,7 +237,13 @@ addButton.addEventListener("click", function() {
 
         showProducts(products);
 
-    
+        // Очистка формы
+        productName.value = "";
+        productPrice.value = "";
+        productImage.value = "";
+
+       
+
 
 
 
