@@ -127,7 +127,6 @@ function showProducts(list) {
     });
 }
 
-// Первоначальный вывод товаров
 showProducts(products);
 
 
@@ -145,4 +144,3 @@ function filterProducts() {
                      !category4.checked;
 
     let result = products.filter(function(item) {
-
