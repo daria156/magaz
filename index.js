@@ -69,3 +69,29 @@ let products = [
 ];
 
 
+let productBlock = document.getElementById("product");
+
+let searchInput = document.getElementById("search-input");
+let searchButton = document.getElementById("button-search");
+
+let category1 = document.getElementById("category1");
+let category2 = document.getElementById("category2");
+let category3 = document.getElementById("category3");
+let category4 = document.getElementById("category4");
+
+let priceFrom = document.getElementById("price-form");
+let priceTo = document.getElementById("price-to");
+
+let openPage = document.getElementById("open-page");
+let addPage = document.getElementById("add-page");
+let mainContainer = document.querySelector(".main-container");
+
+let productName = document.getElementById("product-name");
+let productPrice = document.getElementById("product-price");
+let productImage = document.getElementById("product-image");
+let productCategory = document.getElementById("product-category");
+
+let addButton = document.getElementById("add-product");
+let backButton = document.getElementById("back-button");
+
+
