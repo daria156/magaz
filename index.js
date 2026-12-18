@@ -163,6 +163,10 @@ function filterProducts() {
     showProducts(result);
 }
 
+searchButton.addEventListener("click", filterProducts);
+
+
+
 
 
 
