@@ -95,3 +95,36 @@ let addButton = document.getElementById("add-product");
 let backButton = document.getElementById("back-button");
 
 
+function showProducts(list) {
+
+    productBlock.innerHTML = "";
+
+    if (list.length == 0) {
+        productBlock.innerHTML = "<p>Товары не найдены</p>";
+        return;
+    }
+
+    list.forEach(function(item) {
+
+        let card = document.createElement("div");
+        card.className = "product-card";
+
+        let image = document.createElement("img");
+        image.src = item.image;
+        image.alt = item.name;
+
+        let name = document.createElement("h3");
+        name.textContent = item.name;
+
+        let price = document.createElement("p");
+        price.textContent = item.price.toLocaleString("ru-RU") + " ₽";
+
+        card.appendChild(image);
+        card.appendChild(name);
+        card.appendChild(price);
+
+        productBlock.appendChild(card);
+    });
+}
+
+
